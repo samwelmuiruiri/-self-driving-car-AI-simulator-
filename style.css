@@ -1,0 +1,73 @@
+body {
+    margin: 0;
+    background: #1a1a1a;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+}
+
+#verticalPanel {
+    padding: 20px;
+    background: #2a2a2a;
+    border-radius: 8px;
+    margin-right: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    min-width: 180px;
+}
+
+#verticalPanel h2 {
+    margin: 0 0 10px 0;
+    font-size: 1.2rem;
+    text-align: center;
+    border-bottom: 2px solid #444;
+    padding-bottom: 8px;
+}
+
+.stat-box {
+    background: #111;
+    padding: 10px;
+    border-radius: 4px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.btn {
+    padding: 12px;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+    color: white;
+}
+
+.btn:active {
+    transform: scale(0.98);
+}
+
+.save-btn { background: #2ecc71; }
+.save-btn:hover { background: #27ae60; }
+
+.discard-btn { background: #e74c3c; }
+.discard-btn:hover { background: #c0392b; }
+
+.reset-btn { background: #3498db; }
+.reset-btn:hover { background: #2980b9; }
+
+#carCanvas {
+    background: #555;
+    box-shadow: 0 0 20px rgba(0,0,0,0.8);
+}
+
+#networkCanvas {
+    background: #111;
+    box-shadow: 0 0 20px rgba(0,0,0,0.8);
+    border-left: 2px solid #333;
+}

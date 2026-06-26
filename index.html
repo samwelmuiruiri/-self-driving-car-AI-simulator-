@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Car Self-Driving Simulation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="verticalPanel">
+        <h2>AI Control Center</h2>
+        <div class="stat-box">Generation: <span id="genCount">1</span></div>
+        <button class="btn save-btn" onclick="saveBrain()">💾 Save Best Car</button>
+        <button class="btn discard-btn" onclick="discardBrain()">🗑️ Discard Brain</button>
+        <button class="btn reset-btn" onclick="nextGeneration()">🔄 Next Gen Loop</button>
+    </div>
+
+    <canvas id="carCanvas"></canvas>
+    <canvas id="networkCanvas"></canvas>
+
+    <script src="network.js"></script>
+    <script src="controls.js"></script>
+    <script src="sensor.js"></script>
+    <script src="car.js"></script>
+    <script src="road.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
